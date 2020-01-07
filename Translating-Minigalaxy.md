@@ -1,3 +1,45 @@
-For translating Minigalaxy [Poedit](https://poedit.net/) can be used. Simply open ``data/po/minigalaxy.pot`` with it, pick you language and you can start editing.
+For translating Minigalaxy [Poedit](https://poedit.net/) can be used.
 
-Once you're finished save the language file in ``data/po`` with the name suggested by Poedit. Then the translation can be compiled with the ``scripts/compile-translations.sh`` script in the git repo.
+The process of translation contains the following steps:
+
+1. Install [Poedit](https://poedit.net/)
+
+2. Fork the [git repository](https://github.com/sharkwouter/minigalaxy) (it's the button on the top right)
+
+3. Clone your git repository with:
+```sh
+git clone https://github.com/YOURUSERNAME/minigalaxy
+```
+Replace YOURUSERNAME with your GitHub username.
+
+4. Open ``minigalaxy/data/po/minigalaxy.pot`` with Poedit
+
+5. Select your language
+
+6. Make the translation by filling out all the fields
+
+7. Click save and save the translation with the suggested filename
+
+8. Run the script to compile the translation:
+```
+scripts/compile-translations.sh
+```
+This should be done on in the terminal inside the Minigalaxy directory
+
+9. Start Minigalaxy with the following command:
+```
+bin/minigalaxy
+```
+This should be done on in the terminal inside the Minigalaxy directory. Make sure your system's language is set to the one of the translation.
+
+10. Commit your changes with the following commands:
+```
+git add data
+git commit -m "Added translation"
+git push
+```
+This should be done on in the terminal inside the Minigalaxy directory.
+
+11. Create a pull request. This can be done by going to https://github.com/YOURUSERNAME/minigalaxy and clicking the "new pull request" button. Replace YOURUSERNAME with your GitHub username.
+
+That's it, you have now proposed your translation to the project. Only thing left is to wait for it to be accepted or for some feedback.
