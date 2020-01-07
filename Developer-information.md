@@ -21,6 +21,29 @@ cd minigalaxy
 bin/minigalaxy
 ```
 
+It is also possible to use a VENV with the following set of commands:
+```shell script
+git clone https://github.com/sharkwouter/minigalaxy.git
+cd minigalaxy
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+bin/minigalaxy
+```
+
+## Project structure
+
+- **bin**: contains the minigalaxy launch script
+- **data**: contains the ui files and other non-python files like translations, images and configuration files
+   - **mo**: contains compiled translation
+   - **po**: contains translation files
+   - **ui**: contains the Glade files which contain the interface of Minigalaxy
+- **debian**: contains the rDebian/Ubuntu packaging specific files. [Here](https://www.debian.org/doc/manuals/maint-guide/) is some good documentation on what each file does.
+- **minigalaxy**: contains the source code, the python files in this directory contain code which doesn't draw GTK items like windows and buttons
+    - **window**: contains the source code for all GTK items like windows and buttons
+- **scripts**: contains some scripts for managing translations and creating screenshots for the README
+
+
 ## Glade usage
 
 Glade is used to create GTK interfaces for Minigalaxy whenever possible. The Glade files all have the following in common:
@@ -36,14 +59,3 @@ Glade files are loaded as the base for a class with the following line before th
 ```
 
 Within the class the ``__gtype_name__`` has to match the name of the top level GTK item. Other items are imported using ``widget_name_in_glade = Gtk.Template.Child()``.
-
-## Project structure
-
-- **bin**: contains the minigalaxy launch script
-- **data**: contains the ui files and other non-python files like translations, images and configuration files
-   - **mo**: contains compiled translation
-   - **po**: contains translation files
-   - **ui**: contains the Glade files which contain the interface of Minigalaxy
-- **debian**: contains the rDebian/Ubuntu packaging specific files. [Here](https://www.debian.org/doc/manuals/maint-guide/) is some good documentation on what each file does.
-- **minigalaxy**: contains the source code
-- **scripts**: contains some scripts for managing translations and creating screenshots for the README
