@@ -59,3 +59,23 @@ Glade files are loaded as the base for a class with the following line before th
 ```
 
 Within the class the ``__gtype_name__`` has to match the name of the top level GTK item. Other items are imported using ``widget_name_in_glade = Gtk.Template.Child()``.
+
+## Making strings translatable
+
+Minigalaxy supports translations to multiple different languages. The default language is English. To allow for translations to work, strings will need to be set in a particular way depending on where they are located.
+
+### Glade
+
+Strings in Glade are translatable by default. Please do set a comment for translators to give them a little bit of context as to where the string is used and what it is used for.
+
+### Python
+In python for a string to be translatable, first makes sure the following import can be found in the file you're working in:
+```python
+from minigalaxy.translation import _
+```
+
+Then you can simply make your strings translatable by defining them by changing your string definition from the following format ``"your string"`` to ``_("your string")``.
+
+### Adding your strings to the translation files
+
+After you've defined translatable strings, you'll still need to add them to the translation file. This can simply be done by running the ``scripts/update-translation-files.sh`` script.
