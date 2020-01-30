@@ -86,9 +86,9 @@ Generally the Minigalaxy code is pretty clean, but there are some problem areas 
 - ``minigalaxy/window/windows.py`` should not contain the code for sorting the library and creating gametiles.
 - ``minigalaxy/windows/gametile.py`` should not contain the code for downloading and launching games.
 - ``minigalaxy/config.py``has a set function which isn't thread-safe. This class should probably be a singleton. It must at least have a queue in the future.
-- Multiple files contain constants. These should be stored in a ``constants.py`` file.
-- The authenticate function in ``minigalaxy/api.py`` should be a creator which is called before every other api function. Calling it directly should very rarely be required.
-- The directory ``minigalaxy/window`` should be renamed, probably to something like gtk.
+- ~~Multiple files contain constants. These should be stored in a ``constants.py`` file.~~
+- ~~The authenticate function in ``minigalaxy/api.py`` should be a creator which is called before every other api function. Calling it directly should very rarely be required.~~ (probably not needed, the __request function handles this)
+- ~~The directory ``minigalaxy/window`` should be renamed, probably to something like gtk.~~
 - Usage info in ``bin/minigalaxy`` is not translatable.
 - There are currently no unit tests. Not for any of the code.
 - There should be a lint test for merge requests and commits to master configured on github.
