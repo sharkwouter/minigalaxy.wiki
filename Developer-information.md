@@ -83,7 +83,7 @@ After you've defined translatable strings, you'll still need to add them to the 
 ## Problems with the code
 
 Generally the Minigalaxy code is pretty clean, but there are some problem areas which will likely require fixing in the future:
-- ``minigalaxy/window/windows.py`` should not contain the code for sorting the library and creating gametiles.
+- ~~``minigalaxy/window/windows.py`` should not contain the code for sorting the library and creating gametiles.~~
 - ``minigalaxy/windows/gametile.py`` should not contain the code for downloading and launching games.
 - ~~``minigalaxy/config.py``has a set function which isn't thread-safe. This class should probably be a singleton. It must at least have a queue in the future.~~ No queue was needed, it may still need to be converted to a singleton class
 - ~~Multiple files contain constants. These should be stored in a ``constants.py`` file.~~
