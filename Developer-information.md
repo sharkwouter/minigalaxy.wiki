@@ -91,4 +91,4 @@ Generally the Minigalaxy code is pretty clean, but there are some problem areas 
 - ~~The directory ``minigalaxy/window`` should be renamed, probably to something like gtk.~~
 - Usage info in ``bin/minigalaxy`` is not translatable.
 - There are currently no unit tests. Not for any of the code.
-- There should be a lint test for merge requests and commits to master configured on github.
+- ~~There should be a lint test for merge requests and commits to master configured on github.~~
