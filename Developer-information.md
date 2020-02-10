@@ -41,8 +41,12 @@ bin/minigalaxy
 - **debian**: contains the rDebian/Ubuntu packaging specific files. [Here](https://www.debian.org/doc/manuals/maint-guide/) is some good documentation on what each file does.
 - **minigalaxy**: contains the source code, the python files in this directory contain code which doesn't draw GTK items like windows and buttons
     - **ui**: contains the source code for all GTK items like windows and buttons
+- **tests**: contains unit tests for the project
 - **scripts**: contains some scripts for managing translations and creating screenshots for the README
 
+### Python Files
+
+WIP
 
 ## Glade usage
 
