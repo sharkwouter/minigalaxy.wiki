@@ -96,3 +96,4 @@ Generally the Minigalaxy code is pretty clean, but there are some problem areas 
 - Usage info in ``bin/minigalaxy`` is not translatable.
 - There are currently no unit tests. Not for any of the code.
 - ~~There should be a lint test for merge requests and commits to master configured on github.~~
+- Downloading happens in chunks of 4 KB.
