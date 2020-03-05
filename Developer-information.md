@@ -78,7 +78,7 @@ In python for a string to be translatable, first makes sure the following import
 from minigalaxy.translation import _
 ```
 
-Then you can simply make your strings translatable by defining them by changing your string definition from the following format ``"your string"`` to ``_("your string")``.
+Then you can simply make your strings translatable by defining them by changing your string definition from the following format ``"your string"`` to ``_("your string")``. When using format on translatable strings, do so like ``_("your string {}").format(variable)``. Using format within the brackets makes the translation unable to load.
 
 ### Adding your strings to the translation files
 
@@ -88,4 +88,4 @@ After you've defined translatable strings, you'll still need to add them to the 
 
 Generally the Minigalaxy code is pretty clean, but there are some problem areas which will likely require fixing in the future:
 - Usage info in ``bin/minigalaxy`` is not translatable.
-- Unit test coverage is kind of bad.
+- Unit test coverage is bad.
