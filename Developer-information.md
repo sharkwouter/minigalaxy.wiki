@@ -78,7 +78,9 @@ In python for a string to be translatable, first makes sure the following import
 from minigalaxy.translation import _
 ```
 
-Then you can simply make your strings translatable by defining them by changing your string definition from the following format ``"your string"`` to ``_("your string")``. When using format on translatable strings, do so like ``_("your string {}").format(variable)``. Using format within the brackets makes the translation unable to load.
+Then you can simply make your strings translatable by defining them by changing your string definition from the following format ``"your string"`` to ``_("your string")``.
+
+When using format on translatable strings, do so like ``_("your string {}").format(variable)``. Using format within the brackets makes the translation unable to load.
 
 ### Adding your strings to the translation files
 
