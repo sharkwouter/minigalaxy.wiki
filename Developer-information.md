@@ -1,3 +1,12 @@
+## Table of contents
+- [Tools](#Tools)
+- [Setting up a development environment](#setting-up-a-development-environment)
+- [Project structure](#project-structure)
+- [Glade usage](#glade-usage)
+- [Making strings translatable](#making-strings-translatable)
+- [Problems with the code](#problems-with-the-code)
+
+## Tools
 Minigalaxy has been created using the following tools:
  - [Python 3](https://www.python.org/)
  - [PyGObject](https://pygobject.readthedocs.io/en/latest/index.html)
