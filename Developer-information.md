@@ -4,6 +4,7 @@
 - [Project structure](#project-structure)
 - [Glade usage](#glade-usage)
 - [Making strings translatable](#making-strings-translatable)
+- [Adding an option to the settings menu](#adding-an-option-to-the-settings-menu)
 - [Problems with the code](#problems-with-the-code)
 
 ## Tools
@@ -53,10 +54,6 @@ bin/minigalaxy
 - **tests**: contains unit tests for the project
 - **scripts**: contains some scripts for managing translations and creating screenshots for the README
 
-### Python Files
-
-WIP
-
 ## Glade usage
 
 Glade is used to create GTK interfaces for Minigalaxy whenever possible. The Glade files all have the following in common:
@@ -94,6 +91,19 @@ When using format on translatable strings, do so like ``_("your string {}").form
 ### Adding your strings to the translation files
 
 After you've defined translatable strings, you'll still need to add them to the translation file. This can simply be done by running the ``scripts/update-translation-files.sh`` script.
+
+## Adding an option to the settings menu
+
+Adding an additional option to the settings menu is relatively simple, but requires changes to multiple files. Here is a list of actions which need to be performed and where to add one.
+
+1. First you come up with a name for the setting and add it to the default configuration. This can be done by adding it to the ``DEFAULT_CONFIGURATION`` dictionary in ``minigalaxy/constants.py``. Settings in the default configuration which aren't in the user's configuration yet are added automatically.
+2. Add a widget which is used to set the setting to the preferences menu. For this open the ``data/ui/preferences.ui`` files with Glade. Make sure to add a label and to give the widget for changing the setting (for instance an entry, switch or combobox) an ID.
+3. Add the widget to the ``minigalaxy/ui/preferences.py`` under the ``Preferences`` class. For this you need to have the ID of your widget. It can be added like the other widgets already there: ``widget_id = Gtk.Template.Child()``. Replace ``widget_id`` with the ID.
+4. Set the state of the widget when the preferences menu is opened. This can be done in the ``minigalaxy/ui/preferences.py`` file in the ``__init__`` method. If your option is a boolean (True or False), you can simply add something like this: ``self.widget_id.set_active(Config.get("your_setting_name"))``. Do replace ``your_setting_name`` and ``widget_id`` with the correct values.
+5. Save the setting when pressing save in the preferences menu. This can be done in the ``save_pressed`` method in ``minigalaxy/ui/preferences.py``. If your setting is a boolean, you can simply add something like this: ``Config.set("your_setting_name", self.widget_id.get_active())``. Do replace ``your_setting_name`` and ``widget_id`` with the correct values.
+6. Make your setting do something. The value a setting is set to can be loaded in any python code in Minigalaxy in which the ``Config`` object has been imported. The following code will return the value of the setting: ``Config.get("your_setting_name")``. Make sure to replace ``your_setting_name`` here and save what is returned to a variable.
+
+Good luck! If you need any help, just hop on Discord and ask.
 
 ## Problems with the code
 
