@@ -11,6 +11,7 @@
 Minigalaxy has been created using the following tools:
  - [Python 3](https://www.python.org/)
  - [PyGObject](https://pygobject.readthedocs.io/en/latest/index.html)
+ - [Requests](https://2.python-requests.org/en/master/) 
  - [Glade](https://glade.gnome.org/)
  - [PyCharm Community Edition](https://www.jetbrains.com/pycharm/)
 
@@ -20,6 +21,7 @@ Setting up a development environment can simply be done by first installing the 
 
 - python3
 - [python3-gi](https://pygobject.readthedocs.io/en/latest/getting_started.html)
+- python3-requests
 - webkit2gtk
 - glade
 - git
