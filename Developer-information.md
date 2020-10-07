@@ -110,5 +110,6 @@ Good luck! If you need any help, just hop on Discord and ask.
 ## Problems with the code
 
 Generally the Minigalaxy code is pretty clean, but there are some problem areas which will likely require fixing in the future:
-- Usage info in ``bin/minigalaxy`` is not translatable.
-- Unit test coverage is bad.
+- Unit test coverage is almost non-existent.
+
+If you find any other issues with the code please report an issue on this repo.
