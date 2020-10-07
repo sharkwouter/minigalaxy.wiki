@@ -50,7 +50,7 @@ bin/minigalaxy
    - **mo**: contains compiled translation
    - **po**: contains translation files
    - **ui**: contains the Glade files which contain the interface of Minigalaxy
-- **debian**: contains the rDebian/Ubuntu packaging specific files. [Here](https://www.debian.org/doc/manuals/maint-guide/) is some good documentation on what each file does.
+- **debian**: contains the Debian/Ubuntu packaging specific files. [Here](https://www.debian.org/doc/manuals/maint-guide/) is some good documentation on what each file does.
 - **minigalaxy**: contains the source code, the python files in this directory contain code which doesn't draw GTK items like windows and buttons
     - **ui**: contains the source code for all GTK items like windows and buttons
 - **tests**: contains unit tests for the project
