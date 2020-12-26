@@ -30,6 +30,7 @@ After having done so, the git repo can be cloned and the application started wit
 ```
 git clone https://github.com/sharkwouter/minigalaxy.git
 cd minigalaxy
+scripts/compile-translations.sh
 bin/minigalaxy
 ```
 
@@ -37,6 +38,7 @@ It is also possible to use a VENV with the following set of commands:
 ```shell script
 git clone https://github.com/sharkwouter/minigalaxy.git
 cd minigalaxy
+scripts/compile-translations.sh
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
