@@ -40,11 +40,11 @@ This should be done on in the terminal inside the Minigalaxy directory. Make sur
 
 11. Commit your changes with the following commands:
 ```
-git add data
+git add data/po/youtranslation.po
 git commit -m "Added translation"
 git push
 ```
-This should be done on in the terminal inside the Minigalaxy directory.
+Replace ``yourtranslation.po`` with the filename for your translation here. This should be done on in the terminal inside the Minigalaxy directory.
 
 12. Create a pull request. This can be done by going to https://github.com/YOURUSERNAME/minigalaxy and clicking the "new pull request" button. Replace YOURUSERNAME with your GitHub username.
 
