@@ -111,8 +111,4 @@ Good luck! If you need any help, just hop on Discord and ask.
 
 ## Problems with the code
 
-Generally the Minigalaxy code is pretty clean, but there are some problem areas which will likely require fixing in the future:
-- Unit test coverage is not measured.
-- There are a lot of linting issues in the code.
-
-If you find any other issues with the code please report an issue on this repo.
+Generally the Minigalaxy code is pretty clean, but there are some problem areas which will likely require fixing in the future. If you find any issues with the code please let us know by reporting an issue on this repo.
