@@ -32,20 +32,22 @@ scripts/compile-translations.sh
 ```
 This should be done on in the terminal inside the Minigalaxy directory
 
-10. Start Minigalaxy with the following command:
+10. Add your language to the properties menu. This can be done by updating the ``SUPPORTED_LOCALES`` variable in ``minigalaxy/constants.py`` with a text editor. The first field is the name of the translation file without extension, the second part is the English name for the language. Running step 4 again and updating the translation file with PoEdit again is recommended here, since the language name can be translated.
+
+11. Start Minigalaxy with the following command:
 ```
 bin/minigalaxy
 ```
-This should be done on in the terminal inside the Minigalaxy directory. Make sure your system's language is set to the one of the translation.
+This should be done on in the terminal inside the Minigalaxy directory. Open preferences and set the language. Then exit and start Minigalaxy again to test the translation.
 
-11. Commit your changes with the following commands:
+12. Commit your changes with the following commands:
 ```
-git add data/po/youtranslation.po
+git add data/po/youtranslation.po minigalaxy/cpmstants.py
 git commit -m "Added translation"
 git push
 ```
 Replace ``yourtranslation.po`` with the filename for your translation here. This should be done on in the terminal inside the Minigalaxy directory.
 
-12. Create a pull request. This can be done by going to https://github.com/YOURUSERNAME/minigalaxy and clicking the "new pull request" button. Replace YOURUSERNAME with your GitHub username.
+13. Create a pull request. This can be done by going to https://github.com/YOURUSERNAME/minigalaxy and clicking the "new pull request" button. Replace YOURUSERNAME with your GitHub username.
 
 That's it, you have now proposed your translation to the project. Only thing left is to wait for it to be accepted or for some feedback.
