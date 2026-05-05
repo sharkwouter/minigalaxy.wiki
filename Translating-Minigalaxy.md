@@ -36,7 +36,7 @@ This should be done on in the terminal inside the Minigalaxy directory
 
 11. Start Minigalaxy with the following command:
 ```
-bin/minigalaxy
+python -m minigalaxy
 ```
 This should be done on in the terminal inside the Minigalaxy directory. Open preferences and set the language. Then exit and start Minigalaxy again to test the translation.
 
