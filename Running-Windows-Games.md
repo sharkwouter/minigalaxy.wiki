@@ -9,6 +9,7 @@ To run Windows games, you must have the following installed on your system:
   It is possible to use another `wine` variant or implementation (like Proton or UMU), but this requires advanced configuration.
 - `winetricks`: This is optional, but very helpful for a lot of games.
 - `wine-mono`: Mono (the linux implementation of .NET-Framework) isn't needed by a lot of games, but wine can be very persistent in asking about it when starting a prefix.
+- To install them, Minigalaxy must be configured to show windows games
 
 It is also helpful to have a basic understanding of [Wine](https://gitlab.winehq.org/wine/wine/-/wikis/Wine-User's-Guide#using-wine).
 
