@@ -94,12 +94,22 @@ This works when there is no `exe` file in the game's root directory:
    
 This will not work when there are multiple `exe` files in the game's root directory because Minigalaxy does not check the files in any deterministic order.
 
-### Issues with running the game
+### Issues with running a game
 
 When Minigalaxy was able to correctly **start** the game (and wine) process, the game might still fail to run or crash.
 
 These kinds of issues can't be dealt with by Minigalaxy because these happen when the game's wine prefix is missing some configuration or dependency.
 
 Fixing issues here often requires a combination of research and trial-and-error with applying range of different winetricks.
+
+What is needed here is highly dependent on the system's wine installation (or variant chosen) and - possibly optional - additional libraries:
+- The wine version in general
+- Bitness of the build. 32bit, 64bit with "old" WoW mode or with the new "experimental" WoW mode. The "old" WoW build requires 64bit AND 32bit libraries on the system when 32bit games shall be run. The new mode theoretically only need 64bit, but seems to have issue with very old games (16bit era).
+- Installed gstreamer plugins. Depends on bitness and media files used by the game.
+
+#### Common fixes for 'vanilla' wine
+
+- Make sure to have installed all gstreamer plugins, including the "bad" ones. Depending on the wine build, in both 32bit and 64bit.
+- `winetricks DXVK`: Starting with wine version ~9 or higher, this is often enough to get most modern games running.
 
 (This section is still WIP)
