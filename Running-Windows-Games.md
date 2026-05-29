@@ -27,7 +27,7 @@ Always try to remove unnecessary complexity first:
    Reason: This is a hard requirement - Minigalaxy makes use of links to set up the wine prefix.
    
 Once you have made sure that the minimal basic structure is as expected, you can try to find the cause of your issue.  
-If you have detected the issue and can't fix it on your side, please create a ticket supply as much of the following information as possible:
+If you have detected the issue and can't fix it on your side, please create a ticket and supply as much of the following information as possible:
 
 - The game name and version
 - The output of `ls -l ~/GOG Games/<game-name>`
@@ -105,11 +105,13 @@ Fixing issues here often requires a combination of research and trial-and-error 
 What is needed here is highly dependent on the system's wine installation (or variant chosen) and - possibly optional - additional libraries:
 - The wine version in general
 - Bitness of the build. 32bit, 64bit with "old" WoW mode or with the new "experimental" WoW mode. The "old" WoW build requires 64bit AND 32bit libraries on the system when 32bit games shall be run. The new mode theoretically only need 64bit, but seems to have issue with very old games (16bit era).
-- Installed gstreamer plugins. Depends on bitness and media files used by the game.
+- Installed gstreamer plugins. This depends on bitness and media files used by the game.
 
 #### Common fixes for 'vanilla' wine
 
-- Make sure to have installed all gstreamer plugins, including the "bad" ones. Depending on the wine build, in both 32bit and 64bit.
-- `winetricks DXVK`: Starting with wine version ~9 or higher, this is often enough to get most modern games running.
+For a lot of games, a quick google search can bring first hints about necessary tricks or workarounds. Check results from **winehq** and **protondb** first (some 'protontricks' are basically winetricks and can be applied just the same).
+
+- Make sure to install all gstreamer plugins, including the "bad" ones. Depending on the wine build, in both 32bit and 64bit.
+- `winetricks dxvk`: Starting with wine version ~9 or higher, this is often enough to get most modern games running. Be aware, however, that some copy-protections consider this a hack which might result in bans in MP games.
 
 (This section is still WIP)
