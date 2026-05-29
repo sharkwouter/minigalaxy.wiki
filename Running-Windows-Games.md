@@ -112,6 +112,8 @@ What is needed here is highly dependent on the system's wine installation (or va
 For a lot of games, a quick google search can bring first hints about necessary tricks or workarounds. Check results from **winehq** and **protondb** first (some 'protontricks' are basically winetricks and can be applied just the same).
 
 - Make sure to install all gstreamer plugins, including the "bad" ones. Depending on the wine build, in both 32bit and 64bit.
-- `winetricks dxvk`: Starting with wine version ~9 or higher, this is often enough to get most modern games running. Be aware, however, that some copy-protections consider this a hack which might result in bans in MP games.
+- `winetricks dxvk`: Starting with wine version ~9 or higher, this is often enough to get most modern games running. Be aware, however, that this could be considered to be a hack which might get you banned from MP games, according to [the author of DXVK](https://github.com/doitsujin/dxvk#online-multi-player-games).
+- Sometimes, the media decoding in wine and gstreamer doesn't work or is missing codecs. In these situations it might help to install the codecs in the wine prefix instead. Winetricks to try for that are:  
+  * `allcodecs` as a convenient, but possibly unnecessarily large "fix-all" (contains all except windows media wma/wmv)
 
 (This section is still WIP)
